@@ -1,0 +1,58 @@
+{
+  "common": {
+    "next": "다음",
+    "prev": "이전",
+    "confirm": "확인",
+    "cancel": "취소",
+    "start": "시작하기",
+    "retry": "다시 풀기",
+    "dashboard": "대시보드",
+    "pastExam": "기출문제",
+    "practice": "연습문제",
+    "mypage": "마이페이지"
+  },
+  "onboarding": {
+    "splash": "TOPIK 문제은행",
+    "selectLanguage": "언어를 선택하세요",
+    "languageHint": "마이페이지 → 설정에서 언제든 변경 가능",
+    "selectLevel": "목표 레벨을 선택하세요",
+    "complete": "설정이 완료되었습니다!",
+    "skip": "건너뛰기"
+  },
+  "auth": {
+    "login": "로그인",
+    "signup": "회원가입",
+    "email": "이메일",
+    "password": "비밀번호",
+    "forgotPassword": "비밀번호 찾기",
+    "name": "이름",
+    "confirmPassword": "비밀번호 확인"
+  },
+  "dashboard": {
+    "greeting": "{name}님, 오늘도 화이팅!",
+    "examGoal": "시험 목표",
+    "streak": "연속 학습",
+    "recommendation": "오늘의 추천학습",
+    "startQuiz": "바로 풀기",
+    "diagnosis": "학습 진단",
+    "weakTypes": "취약 유형"
+  },
+  "quiz": {
+    "correct": "정답입니다!",
+    "incorrect": "오답입니다",
+    "question": "문제",
+    "result": "결과",
+    "explain": "해설",
+    "similarQuiz": "유사 문제 다시 풀기",
+    "otherType": "다른 유형 선택",
+    "goToDashboard": "대시보드로 이동"
+  },
+  "exam": {
+    "selectMode": "방식을 선택하세요",
+    "typeSelect": "유형선택풀기",
+    "examMode": "실전모드",
+    "mockExam": "실전 모의고사",
+    "selectRound": "회차를 선택하세요",
+    "allRounds": "전체 회차"
+  }
+}
